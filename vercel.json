@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://newsbymitaliramani.blogspot.com/$1",
+      "permanent": true
+    }
+  ]
+}
